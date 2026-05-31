@@ -69,7 +69,7 @@ let warpSpeed = false;
 const textSequence = ["Chúc Mừng", " bé nhà anh", "1-6", "tết thiếu nhi", "vui vẻ nha"];
 
 // Nội dung bức thư HTML (Bạn có thể tự do chỉnh sửa)
-const letterContent = ` Chúc em một ngày Quốc tế Thiếu nhi 1/6 thật vui vẻ nhé, cô bé đáng yêu của anh. Dù em đã lớn đến đâu thì trong mắt anh vẫn luôn là người anh muốn yêu thương, che chở và chiều chuộng mỗi ngày.Cảm ơn em đã xuất hiện và mang đến cho anh thật nhiều niềm vui, những nụ cười và những khoảnh khắc hạnh phúc. Anh mong rằng hôm nay và cả những ngày sau này, em sẽ luôn được yêu thương, bình an và hạnh phúc.Chúc bảo bối của anh 1/6 vui vẻ. Anh yêu em rất nhiều 💖`;
+const letterContent = ` Chúc bé yêu của anh 1/6 vui vẻ nha ❤️. Tuy không còn là thiếu nhi nữa nhưng em vẫn là em bé đáng yêu nhất của anh. Chúc em luôn xinh đẹp, vui vẻ và hạnh phúc. Anh yêu em nhiều lắm! 🥰`;
 
 function rand(a, b) { return a + Math.random() * (b - a); }
 function randInt(a, b) { return Math.floor(rand(a, b + 1)); }
